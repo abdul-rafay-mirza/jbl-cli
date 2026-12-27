@@ -3,7 +3,7 @@
 
   jbl connect     search and connect (stays connected in the background)
   jbl status      show connection and current mode
-  jbl anc         noise cancelling
+  jbl nc          noise cancelling
   jbl aa          Ambient Aware
   jbl tt          TalkThru
   jbl disconnect  disconnect and stop the background process
@@ -23,7 +23,7 @@ COMMANDS = {
     "ambient":  "aa910710010002010300",
     "talkthru": "aa910710010002000301",
 }
-ALIASES = {"anc": "anc", "aa": "ambient", "tt": "talkthru"}
+ALIASES = {"nc": "anc", "aa": "ambient", "tt": "talkthru"}
 ADDRESS = ("127.0.0.1", 52555)
 
 

@@ -20,12 +20,26 @@ Make sure Bluetooth is running:
 sudo systemctl enable --now bluetooth
 ```
 
+## Uninstall (Arch Linux)
+
+Using yay
+
+```
+yay -Rns jbl-cli
+```
+
+Using paru
+
+```
+paru -Rns jbl-cli
+```
+
 ## Usage
 
 ```sh
 jbl connect      # search and connect
 jbl status       # connection and current mode
-jbl anc          # noise cancelling
+jbl nc           # noise cancelling
 jbl aa           # Ambient Aware
 jbl tt           # TalkThru
 jbl disconnect   # disconnect and stop the background process
