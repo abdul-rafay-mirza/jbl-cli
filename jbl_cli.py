@@ -6,6 +6,7 @@
   jbl nc          noise cancelling
   jbl aa          Ambient Aware
   jbl tt          TalkThru
+  jbl off         Ambient Sound Control off
   jbl disconnect  disconnect and stop the background process
   jbl --help      show this help
 """
@@ -22,6 +23,7 @@ COMMANDS = {
     "anc":      "aa910710010102000300",
     "ambient":  "aa910710010002010300",
     "talkthru": "aa910710010002000301",
+    "off":      "aa910710010002000300",
 }
 ALIASES = {"nc": "anc", "aa": "ambient", "tt": "talkthru"}
 ADDRESS = ("127.0.0.1", 52555)

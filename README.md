@@ -6,7 +6,7 @@ Unofficial project, not affiliated with JBL or Harman.
 
 ## Install (Arch Linux)
 
-Put `PKGBUILD`, `jbl_mode.py` and `jbl.fish` in one directory, then run:
+Put `PKGBUILD`, `jbl_cli.py` and `jbl.fish` in one directory, then run:
 
 ```sh
 makepkg -si
@@ -42,6 +42,7 @@ jbl status       # connection and current mode
 jbl nc           # noise cancelling
 jbl aa           # Ambient Aware
 jbl tt           # TalkThru
+jbl off          # Ambient Sound Control off
 jbl disconnect   # disconnect and stop the background process
 jbl --help       # help
 ```
@@ -49,6 +50,10 @@ jbl --help       # help
 `jbl connect` leaves a background process connected, so other commands don't rescan. Run it again after a reboot or if the earbuds drop.
 
 The fish shell gets tab completion automatically.
+
+## Desktop app
+
+[`jbl-gui`](https://github.com/abdul-rafay-mirza/jbl-switcher/blob/main/linux/PKGBUILD) is a Qt front end that depends on this package. It talks to the same background process.
 
 ## Troubleshooting
 
@@ -70,7 +75,8 @@ Commands are sent over Bluetooth LE. The background process listens only on `127
 | ANC | `aa 91 07 10 01 01 02 00 03 00` |
 | Ambient Aware | `aa 91 07 10 01 00 02 01 03 00` |
 | TalkThru | `aa 91 07 10 01 00 02 00 03 01` |
+| Off | `aa 91 07 10 01 00 02 00 03 00` |
 
 ## Status
 
-The protocol was captured from one pair of earbuds. Other JBL models are untested.
+The protocol was captured from one pair of earbuds, except the Off command, which is inferred from the others and not yet tested. Other JBL models are untested.
