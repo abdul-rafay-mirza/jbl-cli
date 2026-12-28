@@ -123,7 +123,7 @@ def main():
         asyncio.run(serve())
     elif command == "connect":
         connect()
-    elif command in ALIASES or command in ("status", "disconnect"):
+    elif command in ALIASES or command in ("status", "off", "disconnect"):
         print(ask(ALIASES.get(command, command)) or "Not connected. Run: jbl connect")
     else:
         print(__doc__)
